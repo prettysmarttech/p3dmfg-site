@@ -304,3 +304,5 @@ textarea{min-height:150px}
 @media(max-width:980px){.car-track .review{flex-basis:calc((100% - 24px)/2)}}
 @media(max-width:640px){.car-track .review{flex-basis:88%}.car-ctrl{display:none}}
 @media(max-width:760px){.id-list>div{grid-column:auto!important}}
+/* Certification badges: keep natural proportions */
+img.cert-badge{display:block;height:120px!important;width:auto!important;max-width:100%;aspect-ratio:auto;object-fit:contain;margin:0 0 18px;border-radius:12px}
